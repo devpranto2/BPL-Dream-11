@@ -1,7 +1,7 @@
 import React from "react";
 import logo from '../../assets/logo.png'
 import dollerIcon from "../../assets/DoubleDollar.png"
-const Navbar = () => {
+const Navbar = ({coin}) => {
   return (
     <div className=" mx-auto">
       <div className="navbar bg-base-100 shadow-sm">
@@ -15,7 +15,7 @@ const Navbar = () => {
             <li><a href="">Fixture</a></li>
             <li><a href="">Teams</a></li>
             <li><a href="">Schedules</a></li>
-            <button className="btn"><b>0 coin</b> <img src={dollerIcon} alt="" /></button>
+            <button className="btn">{coin} coin <img src={dollerIcon} alt="" /></button>
           </ul>
         </div>
         </div>
